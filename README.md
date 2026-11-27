@@ -4,6 +4,32 @@ An interactive e-commerce marketplace UI built with **Next.js 15 (App Router) + 
 No UI framework: every token, component and animation lives in `app/globals.css`.
 Product, banner and lifestyle photos are real photographs hotlinked from Unsplash (free licence).
 
+![Pola homepage](docs/screenshots/home.png)
+
+## Screenshots
+
+| Light | Dark |
+|---|---|
+| ![Homepage, light](docs/screenshots/home.png) | ![Homepage, dark](docs/screenshots/home-dark.png) |
+
+| Category listing | Product detail |
+|---|---|
+| ![Category listing](docs/screenshots/category.png) | ![Product detail](docs/screenshots/product.png) |
+
+| Cart | Checkout |
+|---|---|
+| ![Cart](docs/screenshots/cart.png) | ![Checkout](docs/screenshots/checkout.png) |
+
+| Seller Center | Design tokens |
+|---|---|
+| ![Seller Center](docs/screenshots/seller.png) | ![Design tokens](docs/screenshots/tokens.png) |
+
+<p align="center">
+  <img src="docs/screenshots/mobile-home.png" alt="Mobile homepage" width="260">
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/mobile-product.png" alt="Mobile product page" width="260">
+</p>
+
 ## Run it
 
 ```bash
